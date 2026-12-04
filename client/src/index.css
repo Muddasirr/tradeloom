@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-up: #16c784;
+  --color-down: #ea3943;
+  --color-panel: #12161c;
+  --color-line: #222a33;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+html, body, #root { height: 100%; }
+body { @apply bg-[#0b0e11] text-slate-200 antialiased; }
+.num { font-variant-numeric: tabular-nums; @apply font-mono; }
+.panel { @apply rounded-lg border border-line bg-panel; }
